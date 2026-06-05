@@ -1,6 +1,7 @@
 package main
 
 import (
+	"Tutorial1/helper"
 	"fmt"
 	"strings"
 )
@@ -14,7 +15,7 @@ func main() {
 	var lastName string
 	var userTickets uint
 	var validName bool
-	greetUsers(confName, remainingTickets, confTickets)
+	helper.GreetUsers(confName, remainingTickets, confTickets)
 
 	for {
 		for !validName {
@@ -57,11 +58,4 @@ func main() {
 		}
 	}
 
-}
-
-func greetUsers(confName string, remainingTickets uint, confTickets uint) {
-	fmt.Println("Hello to " + confName)
-	fmt.Println(remainingTickets, "remainng tickets for", confName, ":")
-	fmt.Printf("%v remaining tickets left for %v\n", remainingTickets, confName)
-	fmt.Printf("ticketsType is %T, remainingTickets is %T, confName is %T\n", confTickets, remainingTickets, confName)
 }
